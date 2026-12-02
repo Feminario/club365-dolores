@@ -53,7 +53,7 @@
      ========================================================= */
   const DOLORES = [
     {
-      id: "invertir", img: "assets/st-hongo.png", color: "#DFF3AF", forma: "forma-estrella-morada.png",
+      id: "invertir", img: "st-hongo.png", color: "#DFF3AF", forma: "forma-estrella-morada.png",
       boton: "Mi plata está quieta y no sé invertir",
       cita: "“Quiero invertir, pero no sé por dónde empezar ni en quién confiar.”",
       titulo: "Tu plata quieta también te está costando",
@@ -89,7 +89,7 @@
       }
     },
     {
-      id: "deudas", img: "assets/st-reloj.png", color: "#F9E1FF", forma: "forma-sol.png",
+      id: "deudas", img: "st-reloj.png", color: "#F9E1FF", forma: "forma-sol.png",
       boton: "Las deudas no me dejan respirar",
       cita: "“Pago y pago la tarjeta y siento que la deuda no baja.”",
       titulo: "Los intereses se están quedando con tu plata",
@@ -134,7 +134,7 @@
       }
     },
     {
-      id: "finmes", img: "assets/st-laptop.png", color: "#C2CBFF", forma: "forma-estrella.png",
+      id: "finmes", img: "st-laptop.png", color: "#C2CBFF", forma: "forma-estrella.png",
       boton: "Llega fin de mes y no sé en qué se me fue",
       cita: "“Gano bien, pero a fin de mes no me queda nada y no entiendo por qué.”",
       titulo: "Tus gastos hormiga también suman",
@@ -168,7 +168,7 @@
       }
     },
     {
-      id: "colchon", img: "assets/st-colchon.png", color: "#FFEAD2", forma: "forma-estrella-naranja.png",
+      id: "colchon", img: "st-colchon.png", color: "#FFEAD2", forma: "forma-estrella-naranja.png",
       boton: "Ahorro y siempre aparece un imprevisto",
       cita: "“Empiezo a ahorrar y siempre aparece algo que me saca del plan.”",
       titulo: "Cada imprevisto en la tarjeta te sale el doble",
@@ -203,7 +203,7 @@
       }
     },
     {
-      id: "metas", img: "assets/ilus-diana.png", color: "#CEA2DD", forma: "forma-destello.png",
+      id: "metas", img: "ilus-diana.png", color: "#CEA2DD", forma: "forma-destello.png",
       boton: "Tengo metas, pero nunca las cumplo",
       cita: "“Llevo años diciendo que voy a viajar, comprar casa… y no avanzo.”",
       titulo: "Tu meta puede costarte menos de tu bolsillo",
@@ -235,7 +235,7 @@
       }
     },
     {
-      id: "retiro", img: "assets/st-poder.png", color: "#DFF3AF", forma: "forma-sol.png",
+      id: "retiro", img: "st-poder.png", color: "#DFF3AF", forma: "forma-sol.png",
       boton: "Me preocupa mi pensión y mi futuro",
       cita: "“No sé si voy a tener con qué vivir cuando me pensione.”",
       titulo: "Cada año que esperas te sale caro",
@@ -271,7 +271,7 @@
       }
     },
     {
-      id: "tiempo", img: "assets/ilus-rompecabezas.png", color: "#C2CBFF", forma: "forma-molinete.png",
+      id: "tiempo", img: "ilus-rompecabezas.png", color: "#C2CBFF", forma: "forma-molinete.png",
       boton: "No tengo tiempo para organizar mis finanzas",
       cita: "“Entre el trabajo y todo lo demás, nunca saco tiempo para sentarme con mis cuentas.”",
       titulo: "Tu tiempo también es plata",
@@ -303,7 +303,7 @@
       }
     },
     {
-      id: "miedo", img: "assets/st-sonar.png", color: "#F9E1FF", forma: "forma-estrella-morada.png",
+      id: "miedo", img: "st-sonar.png", color: "#F9E1FF", forma: "forma-estrella-morada.png",
       boton: "Me da miedo y siento que no es para mí",
       cita: "“Esto de las finanzas no es para mí, me da miedo equivocarme.”",
       titulo: "No es para expertas. Es para ti, acompañada.",
@@ -366,7 +366,7 @@
   function pintarDolores() {
     $("#dolores").innerHTML = DOLORES.map((d, k) => `
       <button type="button" class="dolor" style="--c:${d.color};--d:${k * 60}ms" data-id="${d.id}">
-        <img class="dolor-forma" src="assets/${d.forma}" alt="">
+        <img class="dolor-forma" src="${d.forma}" alt="">
         <span class="dolor-ilus"><img src="${d.img}" alt=""></span>
         <span class="dolor-txt"><small>Me duele…</small>${d.boton}</span>
         <span class="dolor-go">→</span>
@@ -432,7 +432,7 @@
     $("#detalleContenido").innerHTML = `
       <article class="ficha" style="--c:${d.color}">
         <div class="ficha-head">
-          <img class="ficha-forma" src="assets/${d.forma}" alt="">
+          <img class="ficha-forma" src="${d.forma}" alt="">
           <img class="ficha-ilus" src="${d.img}" alt="">
           <p class="eyebrow">Me duele…</p>
           <h2>${d.boton}</h2>
@@ -568,7 +568,7 @@
     ].join("");
     return `
       <div class="precio">
-        <img class="precio-forma" src="assets/forma-estrella-naranja.png" alt="">
+        <img class="precio-forma" src="forma-estrella-naranja.png" alt="">
         <div>
           <p class="eyebrow">${c.nombre} · ${c.cohorte}</p>
           <p class="precio-num">${antes ? `<s>${money(antes)}</s>` : ""}${money(p)}${enCOP ? ` <small>(${c.precioUSD} USD)</small>` : ""}</p>
