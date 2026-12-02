@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>¿Qué te duele? · Club 365 · Feminario</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=MuseoModerno:wght@600;700;800&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+
+  <header class="top">
+    <img class="logo" src="assets/logo-feminario.png" alt="Feminario">
+    <div class="top-actions">
+      <div class="moneda" role="group" aria-label="Moneda">
+        <button type="button" data-moneda="COP" class="on">COP</button>
+        <button type="button" data-moneda="USD">USD</button>
+      </div>
+      <button type="button" class="chip-btn" id="btnLlamada" aria-pressed="false" title="Muestra las notas para la llamada">🎧 Modo llamada</button>
+      <button type="button" class="chip-btn icon" id="btnAjustes" title="Supuestos de la simulación">⚙️</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Portada: elegir el dolor ===== -->
+    <section id="inicio" class="hero">
+      <img class="deco d1" src="assets/forma-estrella-naranja.png" alt="">
+      <img class="deco d2" src="assets/forma-molinete.png" alt="">
+      <img class="deco d3" src="assets/forma-destello.png" alt="">
+      <p class="eyebrow">✦ Club 365 · Tercera cohorte ✦</p>
+      <h1>¿Qué es lo que más <span class="hl">te duele</span> hoy con tu plata?</h1>
+      <p class="lead">Toca lo que más se parece a lo que estás viviendo. Te mostramos, con tus propios números, lo que está en juego.</p>
+      <div class="dolores" id="dolores"></div>
+    </section>
+
+    <!-- ===== Detalle del dolor ===== -->
+    <section id="detalle" class="detalle" hidden>
+      <button type="button" class="volver" id="btnVolver">← Ver otros dolores</button>
+      <div id="detalleContenido"></div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p><strong>Simulación ilustrativa.</strong> Los resultados dependen de los supuestos que ves en ⚙️ y no son una promesa de rentabilidad ni asesoría financiera personalizada.</p>
+    <p>Hecho con cariño por <a href="https://www.instagram.com/feminario.co/" target="_blank" rel="noopener">@feminario.co</a></p>
+  </footer>
+
+  <!-- ===== Ajustes ===== -->
+  <div class="modal" id="ajustes" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="ajTitulo">
+      <button type="button" class="cerrar" data-cerrar aria-label="Cerrar">✕</button>
+      <h2 id="ajTitulo">Supuestos de la simulación</h2>
+      <p class="suave">Ajústalos si la clienta es de otro país o si cambian las tasas. Se aplican a todos los dolores.</p>
+      <div class="aj-grid" id="ajGrid"></div>
+      <button type="button" class="btn" data-cerrar>Listo</button>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
