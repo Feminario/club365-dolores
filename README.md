@@ -44,43 +44,5 @@ linkWhatsApp: "",       // link de WhatsApp → aparece un segundo botón
 trm: 4000, inflacion: 5, rentabilidad: 9, tasaTarjeta: 28, tasaAhorro: 1
 ```
 
-Para editarlo en GitHub: abre `config.js` → lápiz ✏️ → cambia el número → **Commit changes**. En 1 o 2 minutos la página se actualiza.
 
-Los textos de cada dolor (frases, módulos, guion de llamada) están en `app.js`, dentro de `DOLORES`.
-
----
-
-## Publicarlo en TU GitHub (sin usar código)
-
-1. Entra a github.com → botón **+** (arriba a la derecha) → **New repository**.
-2. Nombre: `club365-dolores` · Visibilidad: **Public** · **Create repository**.
-3. En el repositorio vacío, haz clic en **uploading an existing file**.
-4. Descomprime el `.zip` y **arrastra todo el contenido** (`index.html`, `styles.css`, `app.js`, `config.js`, `README.md` y la carpeta `assets`) → **Commit changes**.
-5. Ve a **Settings → Pages**. En *Branch* elige `main` y carpeta `/ (root)` → **Save**.
-6. Espera 1 o 2 minutos. Tu link queda así:
-   `https://TU-USUARIO.github.io/club365-dolores/`
-
-> Si arrastras la carpeta desde el computador y no se sube `assets`, entra a la carpeta y arrastra los archivos dentro de `assets/` desde **Add file → Upload files**, escribiendo `assets/` al inicio del nombre.
-
----
-
-## Pasarlo a la cuenta de Feminario
-
-**Opción A · Transferir el repositorio (recomendada)**
-Así se conserva todo el historial.
-1. Pídele a Andre o a Tina que te den permiso para **crear repositorios** en la organización `feminario` (o que te agreguen como *owner*).
-2. En tu repositorio: **Settings → General →** baja hasta *Danger Zone* → **Transfer ownership**.
-3. Escribe `feminario` como nuevo dueño y confirma.
-4. En el repositorio ya transferido: **Settings → Pages →** `main` / `root` → **Save**.
-5. El link nuevo queda así:
-   `https://feminario.github.io/club365-dolores/`
-   (GitHub redirige el link viejo por un tiempo, pero compartan el nuevo).
-
-**Opción B · Subirlo de cero en la cuenta de Feminario**
-Alguien con acceso a la cuenta de Feminario repite los pasos de "Publicarlo en TU GitHub" desde la organización: **New repository**, Owner `feminario`, y sube el mismo `.zip`.
-
----
-
-## Nota importante
-
-Las simulaciones son **ilustrativas**: usan supuestos de referencia, no prometen rentabilidades y no son asesoría financiera personalizada. Así lo dice el pie de página; no lo quites. La página tiene `noindex`, así que no aparece en Google, pero cualquiera con el link la puede abrir.
+ina; no lo quites. La página tiene `noindex`, así que no aparece en Google, pero cualquiera con el link la puede abrir.
